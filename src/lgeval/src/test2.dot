@@ -1,0 +1,36 @@
+digraph dag {
+	rankdir=LR; ranksep=1.0;
+	edge[fontsize=13,weight=1]; node[fontsize=13,shape=box]; graph[ordering=out];
+
+	/* NODES (OBJECTS) */
+	Obj0 [label="\\sqrt\n(ABSENT)\nObj0\nORRRRRAbove", color = red,peripheries=2,fontcolor=red];
+	Obj1 [label="=\n(z)\nObj1\nORRRR", color = red,fontcolor=red];
+	Obj10 [label="-\n(ABSENT)\nObj10\nORSup", color = red,peripheries=2,fontcolor=red];
+	Obj11 [label="\\int\n(x)\nObj11\nO", color = red,fontcolor=red];
+	Obj12 [label="x\n(ABSENT)\nObj12\nORSupR", color = red,peripheries=2,fontcolor=red];
+	Obj13 [label="e\n(+)\nObj13\nOR", color = red,fontcolor=red];
+	Obj2 [label="-\n(ABSENT)\nObj2\nORRRRR", color = red,peripheries=2,fontcolor=red];
+	Obj3 [label="2\n(ABSENT)\nObj3\nORRRRRBelow", color = red,peripheries=2,fontcolor=red];
+	Obj4 [label="\\infty\n(ABSENT)\nObj4\nOSup", color = red,peripheries=2,fontcolor=red];
+	Obj5 [label="0\n(ABSENT)\nObj5\nOSub", color = red,peripheries=2,fontcolor=red];
+	Obj6 [label="d\n(y)\nObj6\nORR", color = red,fontcolor=red];
+	Obj7 [label="\\pi\n(ABSENT)\nObj7\nORRRRRAboveInside", color = red,peripheries=2,fontcolor=red];
+	Obj8 [label="x\n(=)\nObj8\nORRR", color = red,fontcolor=red];
+	Obj9 [label="2\n(ABSENT)\nObj9\nORSupRSup", color = red,peripheries=2,fontcolor=red];
+	
+	/* EDGES (OBJECT RELATIONSHIPS)    */
+	Obj10 -> Obj12 [label="Right\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj1 -> Obj2 [label="Right\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj11 -> Obj5 [label="Sub\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj11 -> Obj4 [label="Sup\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj2 -> Obj3 [label="Below\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj2 -> Obj0 [label="Above\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj0 -> Obj7 [label="Inside\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj13 -> Obj10 [label="Sup\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj12 -> Obj9 [label="Sup\n(_)\n",color=red,fontcolor=red,penwidth=3];
+	Obj11 -> Obj13 [label="Right"];
+	Obj6 -> Obj8 [label="Right"];
+	Obj13 -> Obj6 [label="Right"];
+	Obj8 -> Obj1 [label="Right"];
+	
+}

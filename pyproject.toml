@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bench_MER_HF"
+description = ""
+authors = [
+  { name = "Luminess" },
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    # Add project dependencies here
+]
+dynamic = ["version"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools]
+packages = [
+    "bench_MER_HF",
+]
+
+
+[tool.setuptools.dynamic]
+version = { attr = "bench_MER_HF.__version__" }
+
+[tool.mypy]
+disallow_untyped_defs = true
+disallow_any_unimported = true
+allow_redefinition = true
+no_implicit_optional = true
+check_untyped_defs = true
+warn_return_any = true
+warn_unused_ignores = true
+show_error_codes = true
+
+[tool.black]
+line-length = 120
+
+[tool.pytest.ini_options]
+addopts = "-ra -q"
+testpaths = [
+    "tests",
+]
+log_cli = true
+log_cli_level = "DEBUG"
+log_cli_format = "[%(levelname)8s] %(message)s %(asctime)s"
+log_cli_date_format = "%Y-%m-%d %H:%M:%S"
+
+[tool.coverage.run]
+omit = [
+  "__init__.py",
+  "__main__.py",
+]
+
+[tool.ruff]
+select = [
+    "E",  # pycodestyle errors
+    "W",  # pycodestyle warnings
+    "F",  # pyflakes
+    "B",  # flake8-bugbear
+]
+ignore = [
+    "E501",  # line too long, handled by black
+    "B008",  # do not perform function calls in argument defaults
+    "C901",  # too complex
+    "E741"
+]
+
+[tool.ruff.per-file-ignores]
+"__init__.py" = ["F401"]
+

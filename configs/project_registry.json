@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "name": "PiEMER_sample",
+      "dpi": 200
+    },
+    {
+      "name": "EPOv0",
+      "dpi": 300
+    }
+  ],
+  "models": [
+    {
+      "name": "MathMLOCRv1",
+      "dpi": 300
+    },
+
+    {
+      "name": "texteller",
+      "dpi": 100
+    }
+  ]
+}

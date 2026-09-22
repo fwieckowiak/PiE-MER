@@ -1,0 +1,94 @@
+{
+  "datasets": [
+    {
+      "name": "PiEMER_sample",
+      "dpi": 200
+    },
+    {
+      "name": "PiEMER_sample2",
+      "dpi": 200
+    },
+    {
+      "name": "i2lcleanGS",
+      "dpi": 200
+    },
+    {
+      "name": "Lumibenchv1",
+      "dpi": 300
+    },
+    {
+      "name": "IBEM",
+      "dpi": 200
+    },
+    {
+      "name": "i2lv2",
+      "dpi": 600
+    },
+    {
+      "name": "ME20k",
+      "dpi": 100
+    },
+    {
+      "name": "EPOv0",
+      "dpi": 300
+    },
+    {
+      "name": "VerifOCR34",
+      "dpi": 300
+    }
+  ],
+  "models": [
+    {
+      "name": "pix2tex",
+      "dpi": 200
+    },
+    {
+      "name": "YourOCR",
+      "dpi": 200
+    },
+    {
+      "name": "Qwen",
+      "dpi": 200
+    },
+    {
+      "name": "dotsOCR",
+      "dpi": 200
+    },
+    {
+      "name": "texify",
+      "dpi": 100
+    },
+    {
+      "name": "texteller",
+      "dpi": 100
+    },
+    {
+      "name": "gpt4mini",
+      "dpi": 200
+    },
+    {
+      "name": "deepseekOCR",
+      "dpi": 200
+    },
+    {
+      "name": "mathnetR",
+      "dpi": 600
+    },
+    {
+      "name": "MathMLOCRv0",
+      "dpi": 300
+    },
+    {
+      "name": "MathMLOCRv1",
+      "dpi": 300
+    },
+    {
+      "name": "MathMLOCRv1BIN",
+      "dpi": 300
+    },
+    {
+      "name": "UNIMERNet",
+      "dpi": 300
+    }
+  ]
+}

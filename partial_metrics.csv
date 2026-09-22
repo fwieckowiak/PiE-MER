@@ -1,0 +1,6 @@
+file_name,metric_mmlimage_missing_from_pred,metric_mmlimage_exact_match,metric_mmlimage_exact_match_ignore_whitespace,metric_mmlimage_levenshtein_distance,metric_mmlimage_levenshtein_distance_normalized,metric_mmlimage_levenshtein_max_length,metric_mmlimage_pixel_difference,metric_mmlimage_pixel_difference_normalized,metric_mmlimage_new_pixel_difference,metric_mmlimage_new_pixel_difference_normalized,metric_mmlimage_new_pixel_difference_histo,metric_mmlimage_new_pixel_difference_histo_normalized,metric_mmlimage_new_pixel_difference_histo_best_shift,metric_mmlimage_new_levenshtein_distance,metric_mmlimage_new_levenshtein_distance_normalized,metric_mmlimage_new_exact_match
+3_basic.png,0,1,1,0,0.0,30.0,0,0.0,0,0.0,0,0.0,"(0, 0)",0,0.0,True
+2_basic.png,0,1,1,0,0.0,16.0,0,0.0,0,0.0,0,0.0,"(0, 0)",0,0.0,True
+4_basic.png,0,1,1,0,0.0,16.0,0,0.0,0,0.0,0,0.0,"(0, 0)",0,0.0,True
+0_basic.png,0,1,1,0,0.0,80.0,0,0.0,0,0.0,0,0.0,"(0, 0)",0,0.0,True
+1_basic.png,0,0,0,23,0.7666666666666667,30.0,178,0.1913978494623656,233,0.25053763440860216,125,0.025150905432595575,"(0, 3)",25,0.8333333333333334,False

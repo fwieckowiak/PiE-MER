@@ -1,0 +1,4 @@
+*.pyc
+*~
+.#*
+msg_debug

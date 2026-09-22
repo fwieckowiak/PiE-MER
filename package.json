@@ -1,0 +1,18 @@
+{
+  "name": "bench_mer_hf",
+  "version": "1.0.0",
+  "description": "bench_MER_HF ==============================",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.25.0"
+  }
+}

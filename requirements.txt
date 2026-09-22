@@ -1,0 +1,17 @@
+scikit-learn
+scikit-build
+setuptools
+wheel
+cmake
+pandas
+matplotlib
+lxml
+opencv-python-headless
+datasets
+nltk
+Levenshtein
+texify
+pix2tex
+Distance
+beautifulsoup4
+mr4mp

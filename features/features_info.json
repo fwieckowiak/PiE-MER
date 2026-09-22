@@ -1,0 +1,49 @@
+{
+    "features": {
+      "general": {
+        "file_name": "Name of the file associated with the equation or dataset entry"
+      },
+      "image_quality": {
+        "image_quality_entropy": "Entropy of the CC count distribution in the image, measuring the complexity of the distribution",
+        "image_quality_cv": "Coefficient of variation of CC count distribution in the image, measuring the spread of the distribution",
+        "image_quality_kurtosis": "Kurtosis of the CC count distribution in the image, measuring the peakedness of the distribution",
+        "image_quality_peak_to_mean": "Ratio of the peak CC count to the mean CC count in the image, measuring the concentration of connected components",
+        "image_quality_background_count": "Total number of background pixels (typically white or near white in binary or grayscale images)",
+        "image_quality_background_ratio": "Proportion of background pixels to total pixels, measuring the sparsity of the image",
+        "image_quality_component_sizes": "Sizes of connected components (clusters of non-background pixels) in the image",
+        "image_quality_component_counts": "Total count of connected components in the image",
+        "image_quality_component_counts_normalized": "Count of connected components normalized by the total image size (width × height)",
+        "image_quality_cc_of_size_1_count": "Number of connected components of size 1 pixel, representing isolated noise",
+        "image_quality_cc_of_size_1_normalized": "Count of 1-pixel connected components normalized by the total image size"
+      },
+      "label_graph": {
+        "lg_num_nodes": "Total number of nodes in the label graph, representing distinct elements in the equation",
+        "lg_num_relations": "Total number of relations in the label graph, representing connections between nodes",
+        "lg_avg_node_degree": "Average degree of nodes in the graph, calculated as the ratio of the number of relations to the number of nodes",
+        "lg_unique_relation_types": "Count of unique relation types (e.g., Right, Above, Sub) present in the label graph",
+        "lg_graph_density": "Graph density, calculated as the ratio of actual relations to the maximum possible relations in the graph",
+        "lg_operator_to_variable_ratio": "Ratio of operator nodes (e.g., +, -, =, *, /) to variable nodes (e.g., x, y, z) in the label graph"
+      },
+      "mathml": {
+        "mml_len_raw_mml": "Length of the raw MathML string (number of characters)",
+        "mml_len_mml_tree": "Total number of nodes in the MathML tree representation of the equation",
+        "mml_max_depth_mml_tree": "Maximum depth of the MathML tree, reflecting the complexity of the equation structure",
+        "mml_content": "Raw MathML content or string representation"
+      },
+      "latex": {
+        "latex_bag_of_tokens": "A collection of all unique tokens (symbols, variables, operators, etc.) found in the LaTeX representation",
+        "latex_len_tokenized_eq": "Length of the tokenized LaTeX equation (number of tokens)",
+        "latex_len_raw_eq": "Length of the raw LaTeX string (number of characters)",
+        "latex_max_depth_raw_eq": "Maximum depth of nested structures in the LaTeX equation (only {}), reflecting its complexity",
+        "latex_string": "Raw LaTeX content or string representation"
+      },
+      "image_metadata": {
+        "img_path_bokeh": "Path to the Bokeh-generated visualization of the equation image",
+        "local_img_path": "Local path to the equation image file",
+        "img_h_dis": "Height of the displayed image",
+        "img_w_dis": "Width of the displayed image",
+        "y_axis": "Vertical axis position or alignment of the image",
+        "x_axis": "Horizontal axis position or alignment of the image"
+      }
+    }
+  }

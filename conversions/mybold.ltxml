@@ -1,0 +1,7 @@
+# mybold.ltxml
+RequirePackage('latexml');
+DefMath(\mathbf, '', sub {
+    my ($stomach, @args) = @_;
+    my $arg = ToMath(@args);
+    return Apply(mathvariant => 'bold', $arg);
+});

@@ -1,0 +1,7 @@
+latex,img_name,file_name,latex_tokenized,len_latex,len_token,split
+$$  A _ { m - 1 }  $$,0.png,0.png,$$ A _ { m - 1 } $$,21,9,test
+$$  \Delta  $$,1.png,1.png,$$ \Delta $$,14,3,test
+$$  r  $$,2.png,2.png,$$ r $$,9,3,test
+$$  D  $$,3.png,3.png,$$ D $$,9,3,test
+$$  r  $$,4.png,4.png,$$ r $$,9,3,test
+$$  A _ { m - 1 }  $$,0.png,dummy_image.png,$$ A _ { m - 1 } $$,21,9,train

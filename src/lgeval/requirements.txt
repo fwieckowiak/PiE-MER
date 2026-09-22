@@ -1,0 +1,8 @@
+beautifulsoup4==4.9.2
+certifi==2021.5.30
+importlib-resources==5.4.0
+mr4mp==2.5.0
+parts==1.4.0
+soupsieve==2.3.1
+tqdm==4.64.1
+zipp==3.6.0
